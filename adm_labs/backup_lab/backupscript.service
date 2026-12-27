@@ -1,0 +1,7 @@
+[Unit]
+Description=Backup script
+
+[Service]
+Type=oneshot
+User=Beard
+ExecStart=/home/Beard/backup.sh /home/Beard/data
